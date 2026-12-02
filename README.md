@@ -35,7 +35,7 @@ An end-to-end, 3-page interactive Power BI dashboard analyzing **10,000 credit c
 
 ## 📸 Dashboard Preview
 
-![Overview](page1.jpg)
-![Credit Risk](page2.jpg)
-![Customer Insights](page3.jpg)
-![Data Model](data_model.png)
+![Overview](page1.jpg.jpg)
+![Credit Risk](page2.jpg.jpg)
+![Customer Insights](page3.jpg.jpg)
+![Data Model](data_model.png.png)
